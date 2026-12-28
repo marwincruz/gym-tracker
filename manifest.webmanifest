@@ -1,7 +1,7 @@
 {
   "name": "Gym Tracker",
   "short_name": "Gym Tracker",
-  "description": "Gym Tracker v0.5: rutinas por temporada y registro de entrenamiento",
+  "description": "Rutinas y progreso personal, v0.6",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
